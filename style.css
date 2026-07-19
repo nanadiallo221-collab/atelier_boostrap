@@ -1,0 +1,22 @@
+.hero{
+    display: flex;
+    color: white;
+    justify-content: center;
+    height: 90vh;
+    align-items: center;
+    text-align: center;
+    background-image: url(https://i.pinimg.com/1200x/f0/7d/4f/f07d4fa4619d19e7d294f2a49427b9a3.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+h3
+{
+    text-align: center;
+}
+.menu1{
+    display: flex;
+    justify-content:space-around;
+    margin:20px
+
+}

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">A & Till</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+           <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">A-propros</a>
+        </li>
+           <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Menu</a>
+        </li>
+           <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Contact</a>
+          </a>
+        </li>
+
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<!--implementation de la partie-->
+ 
+<section class="hero">
+    <div>
+        <h1>Une cuisine authentique, traditionnelle et moderne</h1>
+        <p> Bienvenue dans un lieu où chaque repas devient une expérience, où les saveurs authentiques rencontrent la créativité culinaire pour éveiller vos sens et transformer chaque instant en souvenir gourmand. </p>
+        <button type="button" class="btn btn-success">Réserver une table</button>
+    </div>
+</section>
+<!--implementation de la partie à propos -->
+<section> 
+    <h3>À propos A& Till</h3>
+    <p>Chez A & Till, nous croyons que la cuisine est bien plus qu’un repas : c’est une expérience à partager. Notre restaurant est né de la passion pour les saveurs authentiques et l’envie de créer un lieu chaleureux où chaque visite devient un moment unique.
+
+Nous sélectionnons des produits frais et de qualité, travaillés avec soin par nos chefs pour offrir des plats qui allient tradition et créativité. Que ce soit pour un déjeuner convivial, un dîner raffiné ou une célébration spéciale, nous mettons tout en œuvre pour que votre table soit le théâtre de souvenirs gourmands.
+
+A & Till, c’est l’art de recevoir, le plaisir de déguster et la promesse d’un voyage culinaire qui vous invite à revenir encore et encore.</p>
+</section>
+<!--implementation de la partie menu -->
+<section>
+    <h3>NOS menus</h3>
+    <div class="menu1">
+        <div class="card" style="width: 18rem;">
+  <img src="assets/image.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Delices</h5>
+    <p class="card-text">des fettucine accompagnées de poulet grillé et d’une sauce crémeuse au parmesan. C’est présenté comme un plat réconfortant</p>
+    <a href="#" class="btn btn-success">Commander</a>
+  </div>
+</div><div class="card" style="width: 18rem;">
+  <img src="assets/image.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Plaisir</h5>
+    <p class="card-text">des fettucine accompagnées de poulet grillé et d’une sauce crémeuse au parmesan. C’est présenté comme un plat réconfortant.</p>
+    <a href="#" class="btn btn-success">Commander</a>
+  </div>
+</div><div class="card" style="width: 18rem;">
+  <img src="assets/image.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Succès</h5>
+    <p class="card-text">des fettucine accompagnées de poulet grillé et d’une sauce crémeuse au parmesan. C’est présenté comme un plat réconfortant.</p>
+    <a href="#" class="btn btn-success">Commander</a>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="assets/image.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Plaisir</h5>
+    <p class="card-text">des fettucine accompagnées de poulet grillé et d’une sauce crémeuse au parmesan. C’est présenté comme un plat réconfortant.</p>
+    <a href="#" class="btn btn-success">Commander</a>
+  </div>
+    </div>
+</section>
+<!--implementation de la partie contact -->
+<section>
+    <h3>Contactez-nous</h3>
+    <form>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Prénom et nom</label>
+    <input type="text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputPassword1" class="form-label">Ecrire votre message</label>
+    <input type="text" class="form-control" id="exampleInputPassword1">
+  </div>
+  <div class="mb-3 form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">Check me out</label>
+  </div>
+  <button type="submit" class="btn btn-success">Submit</button>
+</form>
+</body>
+</html>
